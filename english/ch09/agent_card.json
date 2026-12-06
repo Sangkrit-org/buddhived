@@ -1,0 +1,10 @@
+{
+  "name": "accountant",
+  "description": "household expense accounts and monthly summary",
+  "url": "http://localhost:9100/a2a",
+  "version": "1.0.0",
+  "skills": [
+    {"id": "expense_summary", "name": "Monthly expense summary",
+     "description": "gives the item-wise spending for a month"}
+  ]
+}

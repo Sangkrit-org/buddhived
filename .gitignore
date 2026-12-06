@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Secrets: never commit these
+.env
+*.key
+secrets.*
+
+# Private data written by the programs (keep at home)
+assistant_data/
+sahayak_data/
+home/
+*.db
+*.sqlite
+
+# Large files
+*.pt
+*.gguf
+*.safetensors
+*.bin
+*.zip

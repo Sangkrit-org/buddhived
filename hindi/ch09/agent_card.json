@@ -1,0 +1,10 @@
+{
+  "name": "munim",
+  "description": "घर के खर्च का हिसाब और मासिक सारांश",
+  "url": "http://localhost:9100/a2a",
+  "version": "1.0.0",
+  "skills": [
+    {"id": "kharch_saransh", "name": "मासिक खर्च-सारांश",
+     "description": "किसी महीने का मदवार खर्च बताता है"}
+  ]
+}

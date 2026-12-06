@@ -1,0 +1,1 @@
+{"messages": [{"role": "system", "content": "You write a simple two-line summary of a news item."}, {"role": "user", "content": "<long news item>"}, {"role": "assistant", "content": "<ideal two-line summary>"}]}

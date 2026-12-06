@@ -1,0 +1,30 @@
+# Core (Chapters 1-4, 7-9, 13-16, 19-20)
+numpy
+pandas
+matplotlib
+scikit-learn
+pytest
+pydantic
+requests
+ollama
+
+# Chapter 5-6, 10, 17: deep learning (large download; Colab already has torch)
+# torch torchvision
+# transformers datasets peft trl accelerate
+
+# Chapter 8: documents
+# pypdf python-docx
+
+# Chapter 9: MCP and browser agents
+# mcp>=2
+# playwright
+
+# Chapter 11: speech
+# faster-whisper
+
+# Chapter 12: services
+# fastapi uvicorn httpx streamlit openai
+# vllm   (Linux with a GPU)
+
+# Chapter 7: external API (optional)
+# anthropic

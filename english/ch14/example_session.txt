@@ -1,0 +1,7 @@
+You: I have to pay the electricity bill by 20 November, remember it
+
+  [the assistant wants to do this] add_task {"task": "Pay the electricity bill", "due_date": "2026-11-20"}
+  Allow? (yes/no): yes
+  (add_task -> Added: Pay the electricity bill (due 2026-11-20))
+
+Secretary: Added to the task list: electricity bill, by 20 November.
