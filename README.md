@@ -79,6 +79,12 @@ Ollama: [ollama.com](https://ollama.com) से इंस्टॉल करे�
 | [Chapter 19: The Creation and Liberation of Your AI Teacher](english/ch19) | [Open](https://colab.research.google.com/github/Sangkrit-org/buddhived/blob/main/english/ch19/ch19.ipynb) |
 | [Chapter 20: Secure AI: Protection after Liberation](english/ch20) | [Open](https://colab.research.google.com/github/Sangkrit-org/buddhived/blob/main/english/ch20/ch20.ipynb) |
 
+## एआई शिक्षा प्रणाली ॐ · Part of Om
+
+यह भण्डार एआई शिक्षा प्रणाली "ॐ सांकृतम्" का भाग है। ग्यारह पुस्तकों की पूरी श्रृंखला का केन्द्र एआई शिक्षक ॐ है : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)। बुद्धिवेद का संचालक सूत्र है : **अपना एआई शिक्षक स्वयं बनाओ**।
+
+This repository is part of the AI education system "Om Sangkritam"; the hub of the whole eleven-book series is the AI teacher Om: [Sangkrit-org/om](https://github.com/Sangkrit-org/om).
+
 ## लाइसेंस · Licences
 
 | भाग · Part | लाइसेंस · Licence |
